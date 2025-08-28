@@ -1,7 +1,7 @@
 {
   "name": "@faber1999/strapi-v5-wompi-plugin",
   "description": "Plugin para integrar pasarela de pagos con wompi",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "keywords": [],
   "type": "commonjs",
   "publishConfig": {
@@ -25,7 +25,9 @@
     }
   },
   "files": [
-    "dist"
+    "dist",
+    "strapi-server.js",
+    "strapi-admin.js"
   ],
   "scripts": {
     "build": "strapi-plugin build",
