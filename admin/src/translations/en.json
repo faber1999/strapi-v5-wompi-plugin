@@ -1,0 +1,7 @@
+{
+  "plugin.name": "Wompi",
+  "plugin.description": "Integration with Wompi payment gateway for Colombia",
+  "transactions": "Transactions",
+  "webhooks": "Webhooks",
+  "settings": "Settings"
+}

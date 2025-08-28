@@ -1,0 +1,7 @@
+{
+  "plugin.name": "Wompi",
+  "plugin.description": "Integración con la pasarela de pagos Wompi para Colombia",
+  "transactions": "Transacciones",
+  "webhooks": "Webhooks",
+  "settings": "Configuraciones"
+}
